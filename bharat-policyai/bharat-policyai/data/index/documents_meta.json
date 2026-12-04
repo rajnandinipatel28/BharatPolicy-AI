@@ -1,0 +1,26 @@
+[
+  {
+    "document_id": "doc-c50ea76c25d361c6854c26c013f0c96051c92d496bc0bcafdc19547271e85e0a",
+    "original_filename": "budget 2024_25.pdf",
+    "source_url": null,
+    "document_title": null,
+    "publication_date": null,
+    "effective_date": null,
+    "ingestion_timestamp": "2026-09-22T16:07:01.905610+00:00",
+    "content_hash": "c50ea76c25d361c6854c26c013f0c96051c92d496bc0bcafdc19547271e85e0a",
+    "page_count": 62,
+    "document_type": "application/pdf"
+  },
+  {
+    "document_id": "doc-327d11557a9addc322b4d417dfe66894113cf3d9811d10f1944208cb92a87d3e",
+    "original_filename": "budget2021_22.pdf",
+    "source_url": null,
+    "document_title": null,
+    "publication_date": null,
+    "effective_date": null,
+    "ingestion_timestamp": "2026-09-22T16:07:02.197350+00:00",
+    "content_hash": "327d11557a9addc322b4d417dfe66894113cf3d9811d10f1944208cb92a87d3e",
+    "page_count": 21,
+    "document_type": "application/pdf"
+  }
+]
